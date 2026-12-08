@@ -36,18 +36,23 @@ footer img{display:block;width:70px;margin:0 auto 12px;opacity:.85}
 main{padding-bottom:10px}footer{margin-top:0}
 #contact{background:transparent;border-top:0}
 
-/* film block: white card, black film-strip edges */
-#films{background:#f7f4ee !important;color:#1a1712 !important;border:0 !important;padding:52px 36px !important;margin:32px 0 !important}
-#films:before,#films:after{height:14px !important;background:repeating-linear-gradient(90deg,#f7f4ee 0 6px,#111 6px 16px,#f7f4ee 16px 22px) !important;border-top:4px solid #111;border-bottom:4px solid #111;box-sizing:content-box}
+/* film block: golden wood wall from the film, black type, the film's own title */
+@font-face{font-family:Fell;src:url(brand/fell.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Fell;src:url(brand/fell-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:FellSC;src:url(brand/fell-sc.woff2) format("woff2");font-display:swap}
+@font-face{font-family:CourierPrime;src:url(brand/courier-prime.woff2) format("woff2");font-display:swap}
+#films{background:#d9aa5b radial-gradient(ellipse at 50% 40%,#e6bd6e 0,#d9aa5b 55%,#c49248 100%) !important;color:#0d0a06 !important;border:0 !important;padding:54px 36px !important;margin:32px 0 !important;font-family:Fell,Georgia,serif !important}
+#films:before,#films:after{height:14px !important;background:repeating-linear-gradient(90deg,#111 0 6px,#d9aa5b 6px 16px,#111 16px 22px) !important;border-top:4px solid #111;border-bottom:4px solid #111;box-sizing:content-box}
 #films:before{top:0}#films:after{bottom:0}
-#films h2{color:#8a6a2e !important}
-#films h3{color:#0a0a0a !important}
-#films .laurel{color:#8a6a2e !important}
-#films p{color:#2a251d}
-#films .watch a{color:#1a1712 !important;border-color:#1a1712 !important}
-#films .watch a:hover{color:#8a6a2e !important;border-color:#8a6a2e !important}
-#films .watch a.main{background:#111 !important;border-color:#111 !important;color:#f7f4ee !important}
-#films .watch a.main:hover{background:#8a6a2e !important;border-color:#8a6a2e !important}
+#films h2{font-family:CourierPrime,"Courier New",monospace !important;color:#0d0a06 !important;letter-spacing:.24em !important;font-size:.85rem !important}
+#films h3{margin:0 0 4px !important}
+#films h3 img{display:block;width:min(560px,90%);margin:0 auto;filter:brightness(0)}
+#films .laurel{font-family:Fell,Georgia,serif;font-style:italic;color:#2b1d0b !important;font-size:1.1rem}
+#films p{color:#0d0a06 !important;font-family:Fell,Georgia,serif;font-size:1.12rem}
+#films .watch a{font-family:FellSC,Georgia,serif !important;letter-spacing:.12em !important;font-size:1rem !important;text-transform:none !important;color:#0d0a06 !important;border:1.5px solid #0d0a06 !important;background:transparent !important}
+#films .watch a:hover{background:#0d0a06 !important;color:#e6bd6e !important}
+#films .watch a.main{background:#0d0a06 !important;border-color:#0d0a06 !important;color:#e6bd6e !important}
+#films .watch a.main:hover{background:#2b1d0b !important}
 header{border-bottom:0}footer{border-top:1px solid #222}
 </style></head><body>
 <header><h1 class="logo"><img src="brand/cypress-films-logo-white.svg" alt="Cypress Films" width="320" height="330"></h1><p class="tag">Independent films and games from Santa Rosa Beach, Florida</p></header>
@@ -61,7 +66,7 @@ header{border-bottom:0}footer{border-top:1px solid #222}
 <p style="color:var(--muted);font-size:.9rem">Intended for adults: cartoon violence (can be turned off), crude humor and mature themes. Fiction and parody, not legal advice. <a href="https://claude.ai/artifact/JqCHPdgMKyjs3ZfoVsPqPw">Privacy policy &amp; support</a></p>
 </section>
 <section id="films"><h2>Cypress Films presents</h2>
-<h3>Point Washington Outlaws</h3>
+<h3><img src="https://static.wixstatic.com/media/f3e246_bbcb85ce2aa546399ef4f1fbec14800c~mv2.png/v1/fit/w_1400,h_500,q_90/pwo-title.png" alt="Point Washington Outlaws"></h3>
 <p class="laurel">An award-winning independent feature documentary</p>
 <p>Factual stories from the history of Point Washington, Florida, ranging from drug murders to Vikings on motorcycles.</p>
 <div class="watch"><a class="main" href="https://point-washington-outlaws.com">Visit the film</a><a href="https://www.amazon.com/gp/video/detail/B0GS7N1BBS">Prime Video</a><a href="https://tv.apple.com/us/movie/point-washington-outlaws/umc.cmc.in7usyzu1qeyzr400ncty2a">Apple TV</a><a href="https://www.youtube.com/watch?v=HoDqRXAHgfA">YouTube Movies</a><a href="/outlaws/">Press kit</a></div></section>
