@@ -4,7 +4,7 @@
 <meta name="description" content="Cypress Films is an independent film and game studio in Santa Rosa Beach, Florida. Makers of the game DIVORCE: Till Death or Discovery and the film Point Washington Outlaws.">
 <link rel="icon" type="image/png" href="brand/favicon-64.png"><link rel="apple-touch-icon" href="brand/cypress-films-favicon-256.png">
 <style>
-:root{--bg:#120a28;--card:#1d1338;--ink:#f4efe6;--muted:#b9b0cc;--pink:#f47aa8;--gold:#f3cf3b}
+:root{--bg:#000;--card:#1d1338;--ink:#f4efe6;--muted:#b9b0cc;--pink:#f47aa8;--gold:#f3cf3b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 a{color:var(--pink)}header{padding:56px 20px 40px;text-align:center;background:#000;border-bottom:1px solid #2a2140}header .tag{color:#cfc8dc;margin-top:18px}.logo img{opacity:0;animation:cfIn 2.4s ease-out .3s forwards}header .tag{opacity:0;animation:cfFade 1.2s ease-out 2.2s forwards}@keyframes cfIn{0%{opacity:0;filter:blur(6px);transform:scale(.97)}60%{filter:blur(0)}100%{opacity:1;filter:blur(0);transform:scale(1)}}@keyframes cfFade{to{opacity:1}}@media (prefers-reduced-motion:reduce){.logo img,header .tag{animation:none;opacity:1}}
 h1{font-size:2.4rem;margin:0;letter-spacing:.04em}.logo img{width:260px;max-width:70vw;height:auto;display:block;margin:0 auto}.tag{color:var(--muted);margin:.3em 0 0}
@@ -33,8 +33,22 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:24px 20px 48
 #contact a{color:#c9a86a}
 footer{background:#000;color:#a59d8e;font-family:Cinzel,Georgia,serif;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase;padding:28px 20px 40px;border-top:1px solid #2a2140}
 footer img{display:block;width:70px;margin:0 auto 12px;opacity:.85}
-main{padding-bottom:0}footer{margin-top:0}
-#films,#contact{box-shadow:0 0 0 100vmax #000;clip-path:inset(0 -100vmax)}#films{margin-bottom:0}#contact{margin-top:0;border-top:1px solid #2e2920}
+main{padding-bottom:10px}footer{margin-top:0}
+#contact{background:transparent;border-top:0}
+
+/* film block: white card, black film-strip edges */
+#films{background:#f7f4ee !important;color:#1a1712 !important;border:0 !important;padding:52px 36px !important;margin:32px 0 !important}
+#films:before,#films:after{height:14px !important;background:repeating-linear-gradient(90deg,#f7f4ee 0 6px,#111 6px 16px,#f7f4ee 16px 22px) !important;border-top:4px solid #111;border-bottom:4px solid #111;box-sizing:content-box}
+#films:before{top:0}#films:after{bottom:0}
+#films h2{color:#8a6a2e !important}
+#films h3{color:#0a0a0a !important}
+#films .laurel{color:#8a6a2e !important}
+#films p{color:#2a251d}
+#films .watch a{color:#1a1712 !important;border-color:#1a1712 !important}
+#films .watch a:hover{color:#8a6a2e !important;border-color:#8a6a2e !important}
+#films .watch a.main{background:#111 !important;border-color:#111 !important;color:#f7f4ee !important}
+#films .watch a.main:hover{background:#8a6a2e !important;border-color:#8a6a2e !important}
+header{border-bottom:0}footer{border-top:1px solid #222}
 </style></head><body>
 <header><h1 class="logo"><img src="brand/cypress-films-logo-white.svg" alt="Cypress Films" width="320" height="330"></h1><p class="tag">Independent films and games from Santa Rosa Beach, Florida</p></header>
 <main>
